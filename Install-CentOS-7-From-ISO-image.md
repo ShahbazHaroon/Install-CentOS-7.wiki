@@ -1,6 +1,3 @@
-# Install-CentOS-7 From ISO image
-Install CentOS-7 On VMware Workstation 12 From ISO image
-
 <li>	Open VMWare workstation</li>
 <li>	Once VMWare workstation is open, need to follow the following steps to ensure that CentOS-7 is installed:</li>
 <li>	Click file and then New Virtual Machine</li>
